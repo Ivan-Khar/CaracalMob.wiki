@@ -32,8 +32,8 @@
 <td style="width: 50%; height: 21px; text-align: center;"><strong>взрывной</strong></td>
 </tr>
 <tr style="height: 21px;">
-<td style="width: 50%; height: 21px; text-align: center;"><strong>water **(New one!)**</strong></td>
-<td style="width: 50%; height: 21px; text-align: center;"><strong>водный **(Новый!)**</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>water</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>водный</strong></td>
 </tr>
 </tbody>
 </table>
