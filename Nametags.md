@@ -1,9 +1,9 @@
 <table border="0" style="height: 148px; width: 74.916%; border-collapse: collapse; margin-left: auto; margin-right: auto;">
 <tbody>
 <tr style="height: 21px;">
-<td style="width: 50%; height: 21px; text-align: center;">List of all nametags that available on this mod:<br />(case insensitive)</td>
+<td style="width: 50%; height: 21px; text-align: center;">Nametag should contain one of these words<br />(case insensitive)</td>
 <td style="width: 50%; height: 21px; text-align: center;">
-Список всех доступных имен в этом моде:<br />(без учета регистра)
+Неймтег должен содержать любое слово из этого списка:<br />(без учета регистра)
 </td>
 </tr>
 <tr style="height: 21px;">
@@ -11,28 +11,29 @@
 <td style="width: 50%; height: 21px; text-align: center;"><strong>Без имени</strong></td>
 </tr>
 <tr style="height: 21px;">
-<td style="width: 50%; height: 21px; text-align: center;"><strong>Floppa | Big Floppa</strong></td>
-<td style="width: 50%; height: 21px; text-align: center;"><strong>Шлёпа | Большой Шлёпа</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>hat</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>шляп</strong></td>
 </tr>
 <tr style="height: 21px;">
-<td style="width: 50%; height: 21px; text-align: center;">
-<strong>Commander | Floppa Commander</strong><br /> Add <strong>peaceful</strong>&nbsp;at start to make it peaceful
-</td>
-<td style="width: 50%; height: 21px; text-align: center;">
-<strong>Командир | Командир Шлёпа</strong><br /> Добавь <strong>мирный</strong> в начале чтобы сделать его мирным
+<td style="width: 50%; height: 21px; text-align: center;"> <strong>commander </strong>(or <strong>peaceful</strong> to make it peaceful)
+<td style="width: 50%; height: 21px; text-align: center;"> <strong>командир </strong>(или <strong>мирный</strong> чтобы сделать его мирным)
 </td>
 </tr>
 <tr style="height: 21px;">
-<td style="width: 50%; height: 21px; text-align: center;"><strong>Anonymous | Anonymous Floppa</strong></td>
-<td style="width: 50%; height: 21px; text-align: center;"><strong>Анонимус | Анонимный Шлёпа</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>anon</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>аноним</strong></td>
 </tr>
 <tr style="height: 21px;">
-<td style="width: 50%; height: 21px; text-align: center;"><strong>New year | New year's Floppa</strong></td>
-<td style="width: 50%; height: 21px; text-align: center;"><strong>Новогодний | Новогодний Шлёпа</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>year</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>новогодний</strong></td>
 </tr>
 <tr style="height: 21px;">
-<td style="width: 50%; height: 21px; text-align: center;"><strong>Explosive | Explosive Floppa</strong></td>
-<td style="width: 50%; height: 21px; text-align: center;"><strong>Взрывной | Взрывной Шлёпа</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>explosive</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>взрывной</strong></td>
+</tr>
+<tr style="height: 21px;">
+<td style="width: 50%; height: 21px; text-align: center;"><strong>water</strong></td>
+<td style="width: 50%; height: 21px; text-align: center;"><strong>водный</strong></td>
 </tr>
 </tbody>
 </table>
