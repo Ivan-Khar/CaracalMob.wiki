@@ -38,4 +38,4 @@
 </tbody>
 </table>
 
-![All types/Все типы](https://i.imgur.com/7gI8C9c.png)
+![All types/Все типы](https://i.imgur.com/mXDNY7y.png)
